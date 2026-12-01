@@ -1,0 +1,2 @@
+vq_maxdiff_all_V,t_at_max_all_s,vq_maxdiff_excl_V,t_at_max_excl_s,vq_maxdiff_win_1ms_V,vq_maxdiff_win_150ms_V,n_points_hand,n_points_simscape,Kp_times_10A_V,Kp_times_20A_V
+2.81029742830251,0.150000000000001,3.6861775640773e-06,0.151003018707874,5.23516341388586e-10,2.81029742830251,33390,36516,3.86415896391545,7.72831792783089
