@@ -16,6 +16,20 @@ Claude Code와 채팅이 같이 쓰는 진행 상황 파일이다. 맨 위가 �
 
 ## 작업 로그
 
+### 2026-12-02 [Code] stage1 재현 (희수 PC, R2026b) — PASS
+- 요청서 `prompts/stage1_재현_요청_1202.md`대로 진행했다. 팀 저장소를 2972ca9로 pull(작업 트리 깨끗했음), stage1 .m을 `work/stage1_repro_1202/`에 복사해 R2026b Update 1로 `run_stage1` 실행(60초, 경고 없음).
+- 시험 9개: 커밋된 `stage1_test_results.csv`와 **9개 모두 차이 0**(저장된 15자리 기준), 전부 PASS.
+- Simscape 비교: iq 최대 차이 3.4659e-4 A, ωm 3.2126e-5 rad/s → README 기준(3.5e-4, 3.2e-5)과 같음, PASS. vq 최대 차이 2.81 V는 판정에 안 쓰이고 기준값도 없어 비교하지 못했다(원인 미확인).
+- Python 검증(Python 3.14, numpy 2.4.3): `verify_stage1.py` json이 커밋본과 1개 값만 6e-16 A 차이(부동소수점), `check_wiring.py` "WIRING MATCHES REFERENCE". 기본 python(msys64)에는 numpy가 없어 Python314 설치본을 썼다.
+- 상세: `work/stage1_repro_1202/repro_log.md`. 팀 저장소에는 커밋하지 않았다. RCV에도 쓰지 않았다.
+
+### 2026-12-02 [채팅] 스테이지1 리뷰(정리·평가 방법·수정 후보)
+- 한 일: `stage1_motor/` 전체 파일(j2_params, build/test 스크립트, 검증 파이썬, 결과 CSV)과 팀 `docs/03`을 읽고 `docs/stage1_리뷰_1202.md`를 작성했다. 원격 최신(2972ca9)에서도 stage1은 11/18 이후 변경 없음을 확인했다.
+- 결과: 식·결선 버그는 못 찾음. 보완 후보 8개(속도 여유 비교 기준, 데이터시트 대조·18 V·고온 저항 시험 추가, 과전류 감시, 1 ms 기록 미업로드, 디지털 지연, JWG 재확인). 수치 일부는 손계산이며 MATLAB 실행 결과가 아니다.
+- 정정: 11/23 채팅에서 "관절 기준 6.28 rad/s 가능"이라 한 것은 틀림 → 24 V 전압 한계로 약 4.1~4.3 rad/s.
+- `docs/team_notes/Kt_환산_설명_1124.md`의 "원출처 미확인"을 고침(`03` 문서에 maxon 자료 있음).
+- 다음: 희수 PC에서 `run_stage1` 재현(E0) → E1~E3. 로컬 SME_Capstone_git은 원격보다 10커밋 뒤라 먼저 pull.
+
 ### 2026-11-24 [Code] RCV 연구노트 기록 "스테이지1: 모터 구현"
 - 희수 승인("올려") 후 log_progress로 기록했다. 기록 id `ent_slrmecpqlhay`, 프로젝트 `prj_mso3xznduxw0`, stage implement, 날짜 2026-11-24. 본문은 희수가 준 그대로 올렸다.
 - 첫 시도는 앱 자동 권한 검사에 막혔고, 직접 승인을 받은 뒤 성공했다.

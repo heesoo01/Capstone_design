@@ -1,0 +1,25 @@
+﻿26.2.0.3433840 (R2026b) Update 1
+Saved J2_PMSM_Stage1.slx
+     Test             Metric            Simulink    Python    Pass 
+    ______    ______________________    ________    ______    _____
+
+    {'T1'}    {'rise_10_90_ms'     }    0.34969       0.35    true 
+    {'T1'}    {'vmag_max_V'        }     3.8642      3.864    true 
+    {'T2'}    {'rise_10_90_ms'     }    0.34969       0.35    true 
+    {'T2'}    {'vmag_max_V'        }     11.731     11.731    true 
+    {'T3'}    {'iq_min_A'          }    -97.004        -97    true 
+    {'T3'}    {'recover_to_9p8A_ms'}     2.3767       2.38    true 
+    {'T4'}    {'wm_at_20ms'        }     109.73     109.73    true 
+    {'T4'}    {'wm_peak'           }      429.1      429.1    true 
+    {'T5'}    {'iq_final_A'        }       20.9       20.9    true 
+
+PASS: stage-1 hand-built PMSM + FOC matches the independent reference.
+Saved J2_PMSM_SimscapeRef.slx (Simscape reference)
+        id_maxdiff_A: 1.1914e-05
+        iq_maxdiff_A: 3.4659e-04
+          wm_maxdiff: 3.2126e-05
+          wm_peak_dq: 429.0996
+    wm_peak_simscape: 429.0996
+        vq_maxdiff_V: 2.8103
+
+PASS: hand-built motor matches the Simscape PMSM block.

@@ -36,3 +36,6 @@ archive_2026-11_이전주제/week*/이민혁/
 archive_2026-11_이전주제/week*/matlab_results/
 archive_2026-11_이전주제/week5/RAM_upload_*/
 archive_2026-11_이전주제/week6/RCV_attach/
+
+# Simulink 캐시
+*.slxc
