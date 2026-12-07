@@ -1,0 +1,30 @@
+﻿26.2.0.3433840 (R2026b) Update 1
+        iq_peak_abs_A: 10.0391
+          iq_peak_t_s: 1.8770
+             iq_rms_A: 4.1058
+             iq_end_A: 3.0343
+      iq_end_script_A: -3.0343
+    wm_peak_abs_rad_s: 270.5182
+          wm_peak_rpm: 2.5833e+03
+    alpha_peak_rad_s2: 10.2203
+            n_samples: 4001
+
+24V done: 420064 points, 4.0 s
+18V done: 420064 points, 2.9 s
+    case     Vdc    Vmax_V      Kp         Ki       Kaw      Imax_A    sim_s      n_points     iq_err_max_A    iq_err_max_t_s    iq_err_rms_A    n_cmd_steps    cmd_step_times_s    iq_err_max_excl_steps_A    iq_err_max_excl_steps_t_s    id_max_abs_A    vmag_max_V    vmag_max_pct_of_limit    vmag_max_t_s    vlimit_active_ms    vlimit_first_s    vlimit_last_s    oc_max_abs_iq_A    oc_time_over_ms    oc_first_over_s    Te_err_max_Nm    Te_err_rms_Nm    Te_err_max_jointequiv_Nm    wm_check_maxdiff
+    _____    ___    ______    _______    ______    ______    ______    ______    __________    ____________    ______________    ____________    ___________    ________________    _______________________    _________________________    ____________    __________    _____________________    ____________    ________________    ______________    _____________    _______________    _______________    _______________    _____________    _____________    ________________________    ________________
+
+    "24V"    24     12.471    0.38642    293.74    760.16     20.9     3.9519    4.2006e+05       2.6811           1.474           0.014402           2          "1.474 3.019"              0.07723                      2.182                   0            8.0777             64.773               2.075               0                 NaN               NaN             10.039                0                 NaN             0.11695        0.00062825               11.695                  1.0206     
+    "18V"    18     9.3531    0.38642    293.74    760.16     20.9     2.8688    4.2006e+05       2.6811           1.474           0.014402           2          "1.474 3.019"              0.07723                      2.182                   0            8.0777             86.364               2.075               0                 NaN               NaN             10.039                0                 NaN             0.11695        0.00062825               11.695                  1.0206     
+
+
+ans =
+
+  2×30 table
+
+    case     Vdc    Vmax_V      Kp         Ki       Kaw      Imax_A    sim_s      n_points     iq_err_max_A    iq_err_max_t_s    iq_err_rms_A    n_cmd_steps    cmd_step_times_s    iq_err_max_excl_steps_A    iq_err_max_excl_steps_t_s    id_max_abs_A    vmag_max_V    vmag_max_pct_of_limit    vmag_max_t_s    vlimit_active_ms    vlimit_first_s    vlimit_last_s    oc_max_abs_iq_A    oc_time_over_ms    oc_first_over_s    Te_err_max_Nm    Te_err_rms_Nm    Te_err_max_jointequiv_Nm    wm_check_maxdiff
+    _____    ___    ______    _______    ______    ______    ______    ______    __________    ____________    ______________    ____________    ___________    ________________    _______________________    _________________________    ____________    __________    _____________________    ____________    ________________    ______________    _____________    _______________    _______________    _______________    _____________    _____________    ________________________    ________________
+
+    "24V"    24     12.471    0.38642    293.74    760.16     20.9     3.9519    4.2006e+05       2.6811           1.474           0.014402           2          "1.474 3.019"              0.07723                      2.182                   0            8.0777             64.773               2.075               0                 NaN               NaN             10.039                0                 NaN             0.11695        0.00062825               11.695                  1.0206     
+    "18V"    18     9.3531    0.38642    293.74    760.16     20.9     2.8688    4.2006e+05       2.6811           1.474           0.014402           2          "1.474 3.019"              0.07723                      2.182                   0            8.0777             86.364               2.075               0                 NaN               NaN             10.039                0                 NaN             0.11695        0.00062825               11.695                  1.0206     
+

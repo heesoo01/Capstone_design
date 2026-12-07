@@ -1,0 +1,75 @@
+﻿26.2.0.3433840 (R2026b) Update 1
+[경고: Variables specified on the SimulationInput object with global scope will not be resolved by 'existsInGlobalScope'.] 
+[> existsInGlobalScope
+robotics.slcore.internal.util.existsInGlobalScope (25번 라인)에서
+robotics.slmanip.internal.block.RBTAlgorithmBlockMasks.createIKInfoBusIfNeeded (903번 라인)에서
+robotics.slmanip.internal.block.RBTAlgorithmBlockMasks.createIKInfoBus (260번 라인)에서
+Simulink.Simulation.internal.DesktopSimHelper에서
+Simulink.Simulation.internal.DesktopSimHelper.sim에서
+Simulink/SimulationInput/sim에서
+gen_trace_1ms (20번 라인)에서] 
+[경고: Multibody Explorer requires Java to be enabled. Please make sure MATLAB is running with Java enabled and with a valid display. It is not possible to see Simscape Multibody
+visualization using Mechanics Explorer when running MATLAB with the -nojvm or -nodisplay option. Please turn off visualization in the Simscape Multibody: Explorer configuration
+pane of the model 'Gen3_throw_baseline' to silence this warning.] 
+[> Simulink.Simulation.internal.DesktopSimHelper
+Simulink.Simulation.internal.DesktopSimHelper.sim에서
+Simulink/SimulationInput/sim에서
+gen_trace_1ms (20번 라인)에서] 
+[경고: Multibody Explorer requires Java to be enabled. Please make sure MATLAB is running with Java enabled and with a valid display. It is not possible to see
+Simscape Multibody visualization using Mechanics Explorer when running MATLAB with the -nojvm or -nodisplay option. Please turn off visualization in the
+Simscape Multibody: Explorer configuration pane of the model 'Gen3_throw_baseline' to silence this warning.] 
+[> Simulink.Simulation.internal.DesktopSimHelper
+Simulink.Simulation.internal.DesktopSimHelper.sim에서
+Simulink/SimulationInput/sim에서
+gen_trace_1ms (22번 라인)에서] 
+                        default_rows: 89
+                      committed_rows: 89
+              default_same_time_grid: 1
+    default_vs_committed_maxdiff_tau: 4.9738e-14
+    default_vs_committed_maxdiff_vel: 4.8850e-15
+    default_vs_committed_maxdiff_pos: 4.6629e-15
+    default_vs_committed_maxdiff_pow: 4.6185e-14
+                          dense_rows: 4001
+                        dense_dt_max: 0.0010
+             dense_n_duplicate_times: 0
+      dense_vs_committed_maxdiff_tau: 0.0129
+      dense_vs_committed_maxdiff_vel: 6.2577e-04
+      dense_vs_committed_maxdiff_pos: 5.0336e-05
+      dense_vs_committed_maxdiff_pow: 0.0369
+                   dense_tau_peak_Nm: 29.7483
+                dense_vel_peak_rad_s: 2.7052
+                dense_motor_rpm_peak: 2.5833e+03
+                  dense_power_peak_W: 68.0769
+                   dense_power_min_W: -42.0051
+                    dense_tau_rms_Nm: 15.6426
+                 default_tau_peak_Nm: 29.6759
+              all_joints_tau_peak_Nm: 29.7483
+
+
+ans = 
+
+  다음 필드를 포함한 struct:
+
+                        default_rows: 89
+                      committed_rows: 89
+              default_same_time_grid: 1
+    default_vs_committed_maxdiff_tau: 4.9738e-14
+    default_vs_committed_maxdiff_vel: 4.8850e-15
+    default_vs_committed_maxdiff_pos: 4.6629e-15
+    default_vs_committed_maxdiff_pow: 4.6185e-14
+                          dense_rows: 4001
+                        dense_dt_max: 0.0010
+             dense_n_duplicate_times: 0
+      dense_vs_committed_maxdiff_tau: 0.0129
+      dense_vs_committed_maxdiff_vel: 6.2577e-04
+      dense_vs_committed_maxdiff_pos: 5.0336e-05
+      dense_vs_committed_maxdiff_pow: 0.0369
+                   dense_tau_peak_Nm: 29.7483
+                dense_vel_peak_rad_s: 2.7052
+                dense_motor_rpm_peak: 2.5833e+03
+                  dense_power_peak_W: 68.0769
+                   dense_power_min_W: -42.0051
+                    dense_tau_rms_Nm: 15.6426
+                 default_tau_peak_Nm: 29.6759
+              all_joints_tau_peak_Nm: 29.7483
+
