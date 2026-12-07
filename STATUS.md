@@ -16,6 +16,10 @@ Claude Code와 채팅이 같이 쓰는 진행 상황 파일이다. 맨 위가 �
 
 ## 작업 로그
 
+### 2026-12-08 [Code] RCV stage1 기록 + stage2 할 일 후보 정리
+- 희수 승인("올리고") 후 RCV 기록: `ent_50pqg8wv3l9m` "stage 1: 희수 PC 재현·평가·던지기 전류 구동(E4), 팀 저장소 PR #7" (implement, 2026-12-08).
+- 팀 저장소 main 최신 확인(2972ca9, 변화 없음). stage2 문서·코드를 읽고 희수가 할 수 있는 일 8개를 `docs/stage2_할일_후보_1208.md`에 정리(실행은 안 함). 눈에 띈 점: stage2 모델은 무손실(효율·마찰 없음)인데 사양 계산은 η 0.7 가정.
+
 ### 2026-12-08 [Code] stage1 수정 + E4 (요청서 `prompts/stage1_수정_요청_1202.md`)
 - 팀 저장소 갈래 `heesoo/stage1-review`에 5개 커밋, push 완료. PR #7 열림: https://github.com/RAMS-Capstone/SME_Capstone/pull/7 (main 대상, 병합은 민혁).
 - Kt: `j2_params.m` 주석과 `docs/03` Kt 행에 대조 결과만 기록(값 그대로).
