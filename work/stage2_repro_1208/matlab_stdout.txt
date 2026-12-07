@@ -1,0 +1,46 @@
+﻿26.2.0.3433840 (R2026b) Update 1
+Saved D:\Capstone_design\work\stage2_repro_1208\stage2_actuator\J2_Actuator.slx  (Jr = 0.249 kg m^2, Kg = 1.4e+04 N m/rad, s = -1)
+Saved D:\Capstone_design\work\stage2_repro_1208\stage2_actuator\J2_Actuator_TestBench.slx
+[1/5] T1 static 10 N m ... done
+[2/5] T2 sign s = +1 ... done
+[3/5] T3 limit 100 N m ... done
+[4/5] T4 pendulum, same command ... done
+[5/5] T4b pendulum, + Jr feed-forward ... done
+     Test                Metric               Simulink       Python      Pass 
+    _______    __________________________    __________    __________    _____
+
+    {'T1' }    {'tauJ_tail_Nm'          }        9.9999        9.9999    true 
+    {'T1' }    {'deflection_tail_rad'   }    0.00071429    0.00071429    true 
+    {'T1' }    {'tauJ_peak_Nm'          }        18.581        18.581    true 
+    {'T1' }    {'iq_tail_A'             }       -2.2924       -2.2924    true 
+    {'T2' }    {'tauJ_maxdiff_vs_T1_Nm' }             0             0    true 
+    {'T2' }    {'iq_tail_A (sign flips)'}        2.2924        2.2924    true 
+    {'T3' }    {'iq_cmd_max_A'          }          20.9          20.9    true 
+    {'T3' }    {'tauJ_tail_Nm'          }        91.169         91.17    true 
+    {'T4' }    {'max_q_minus_ideal_mrad'}        22.303        22.303    true 
+    {'T4' }    {'iq_peak_A'             }        2.4667        2.4667    true 
+    {'T4b'}    {'max_q_minus_ideal_mrad'}       0.08131      0.081313    true 
+    {'all'}    {'vmag_peak_V (<= Vmax)' }        8.0761        12.471    true 
+
+PASS: J2_Actuator meets all four bench tests.
+
+ans =
+
+  12×5 table
+
+     Test                Metric               Simulink       Python      Pass 
+    _______    __________________________    __________    __________    _____
+
+    {'T1' }    {'tauJ_tail_Nm'          }        9.9999        9.9999    true 
+    {'T1' }    {'deflection_tail_rad'   }    0.00071429    0.00071429    true 
+    {'T1' }    {'tauJ_peak_Nm'          }        18.581        18.581    true 
+    {'T1' }    {'iq_tail_A'             }       -2.2924       -2.2924    true 
+    {'T2' }    {'tauJ_maxdiff_vs_T1_Nm' }             0             0    true 
+    {'T2' }    {'iq_tail_A (sign flips)'}        2.2924        2.2924    true 
+    {'T3' }    {'iq_cmd_max_A'          }          20.9          20.9    true 
+    {'T3' }    {'tauJ_tail_Nm'          }        91.169         91.17    true 
+    {'T4' }    {'max_q_minus_ideal_mrad'}        22.303        22.303    true 
+    {'T4' }    {'iq_peak_A'             }        2.4667        2.4667    true 
+    {'T4b'}    {'max_q_minus_ideal_mrad'}       0.08131      0.081313    true 
+    {'all'}    {'vmag_peak_V (<= Vmax)' }        8.0761        12.471    true 
+

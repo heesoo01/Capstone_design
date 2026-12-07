@@ -16,6 +16,13 @@ Claude Code와 채팅이 같이 쓰는 진행 상황 파일이다. 맨 위가 �
 
 ## 작업 로그
 
+### 2026-12-08 [Code] stage2 재현 (희수 PC, R2026b) — PASS
+- 희수 계획: 민혁이 해 둔 stage를 하나씩 재현 → 검토 → 평가 → 결정·PR → RCV(민혁 몫·희수 몫 구분)로 진행. stage2 시작.
+- `work/stage2_repro_1208/`에 저장소 구조대로 복사해 `build_stage2_actuator` → `build_stage2_testbench` → `test_stage2_actuator` 실행(23초, 경고 없음). 12개 모두 Pass.
+- 커밋된 `stage2_test_results.csv`는 5자리 반올림·`true` 형식이라 파일은 다르지만, 이번 값을 5자리로 반올림하면 12개 모두 같다(T1 피크 18.581 N·m, T4 22.303 mrad, T4b 0.08131 mrad 등).
+- `verify_stage2.py`: 커밋된 기준 JSON과 최대 6.2e-12 차이(부동소수점).
+- 상세: `work/stage2_repro_1208/repro_log.md`. 팀 저장소 커밋 안 함, RCV 안 씀. 다음: stage2 리뷰(식·블록 대조, 가정값).
+
 ### 2026-12-08 [Code] RCV stage1 기록 + stage2 할 일 후보 정리
 - 희수 승인("올리고") 후 RCV 기록: `ent_50pqg8wv3l9m` "stage 1: 희수 PC 재현·평가·던지기 전류 구동(E4), 팀 저장소 PR #7" (implement, 2026-12-08).
 - 팀 저장소 main 최신 확인(2972ca9, 변화 없음). stage2 문서·코드를 읽고 희수가 할 수 있는 일 8개를 `docs/stage2_할일_후보_1208.md`에 정리(실행은 안 함). 눈에 띈 점: stage2 모델은 무손실(효율·마찰 없음)인데 사양 계산은 η 0.7 가정.
