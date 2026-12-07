@@ -81,7 +81,7 @@
 4. `b8125aa` data/joint2_baseline_trace_1ms.csv + data/README.md
 5. `e45832b` stage1_motor/results/stage1_e4_summary.csv, stage1_e4_throw_drive.png, results/README.md
 
-`*.slxc`, `slprj/`는 올리지 않았다. `stage1_motor/results/J2_PMSM_Stage1.slx`는 팀 저장소 안에서 빌드하지 않아 바뀌지 않았다. PR: 이 기록을 쓸 때 앱 브라우저의 GitHub 로그인이 풀려 있어 아직 열지 못했다.
+`*.slxc`, `slprj/`는 올리지 않았다. `stage1_motor/results/J2_PMSM_Stage1.slx`는 팀 저장소 안에서 빌드하지 않아 바뀌지 않았다. PR #7: https://github.com/RAMS-Capstone/SME_Capstone/pull/7 (2026-12-08 열림, 병합은 민혁).
 
 ## 이 폴더의 파일
 - `regress/`: 수정한 stage1 스크립트로 `run_stage1` 다시 돌린 결과, `verification/wiring_stdout.txt`

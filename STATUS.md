@@ -17,7 +17,7 @@ Claude Code와 채팅이 같이 쓰는 진행 상황 파일이다. 맨 위가 �
 ## 작업 로그
 
 ### 2026-12-08 [Code] stage1 수정 + E4 (요청서 `prompts/stage1_수정_요청_1202.md`)
-- 팀 저장소 갈래 `heesoo/stage1-review`에 5개 커밋, push 완료. **PR은 아직 안 열림**(앱 브라우저 GitHub 로그인이 풀려 있음).
+- 팀 저장소 갈래 `heesoo/stage1-review`에 5개 커밋, push 완료. PR #7 열림: https://github.com/RAMS-Capstone/SME_Capstone/pull/7 (main 대상, 병합은 민혁).
 - Kt: `j2_params.m` 주석과 `docs/03` Kt 행에 대조 결과만 기록(값 그대로).
 - 과전류 감시: `overcurrent_report.m` 추가, `test_stage1_pmsm`이 `stage1_overcurrent.csv`에 기록. 회귀: 시험 9개 CSV 바이트 동일, check_wiring WIRING MATCHES REFERENCE. T3만 초과(97.0 A, 7.82 ms).
 - docs/03: 속도 여유 기준을 24 V 전압 한계 4098 rpm(여유 약 37 %)으로, 18 V 한 줄, 5절 6000 rpm에 설명 추가.
