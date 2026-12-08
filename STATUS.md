@@ -20,7 +20,7 @@ Claude Code와 채팅이 같이 쓰는 진행 상황 파일이다. 맨 위가 �
 - 팀 저장소 branch `heesoo/stage2-eval`(PR #7 branch 위에 쌓음) → PR #8 https://github.com/RAMS-Capstone/SME_Capstone/pull/8 (base `heesoo/stage1-review`). #7 병합 뒤 base를 main으로 바꿔야 함. 병합은 민혁.
 - 내용: `stage2_actuator/eval_stage2.m`(work 스크립트를 팀 폴더 경로로 옮김), `results/stage2_eval_damping/throw.csv/.png`, README "재현과 평가" 절. 팀 폴더에서 build→eval 다시 실행, work 결과와 차이 0(실행 시간 열 제외). 출력 `work/stage2_eval_1208/team_run_stdout.txt`.
 - 빌드된 `J2_Actuator*.slx`는 커밋 안 함(팀 clone에 untracked로 남음). 이 PC에 `gh` 없음 → PR은 브라우저로 열었음.
-- RCV stage2 본문 초안 작성, 희수 승인 대기.
+- RCV stage2 기록 올림(희수 "올려" 승인, entry `ent_alnrme8t25cp`, implement 단계).
 
 ### 2026-12-08 [Code] stage2 평가 S2-E1·S2-E3 (측정 기록)
 - 희수 결정: 평가는 감쇠비 민감도와 던지기 토크 두 개만. 모델을 덜어내지 않고 그대로 두고, 강성 3단계·히스테리시스·J_WG 조사는 안 함. 18 V·10.4 A는 stage4에서.
