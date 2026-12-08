@@ -1,0 +1,65 @@
+26.2.0.3433840 (R2026b) Update 1
+J2_Actuator.slx not found -> building it with stage2_actuator/build_stage2_actuator
+Saved D:\Capstone_design\work\stage3_repro_1208\stage2_actuator\J2_Actuator.slx  (Jr = 0.249 kg m^2, Kg = 1.4e+04 N m/rad, s = -1)
+Start alignment at q0: q0(2) = 0.0000 rad, CTC holding torque tau0(2) = 0.000 N m
+  theta_m0 = s*N*(q0(2) + tau0/Kg) = -0.000 rad (motor side)
+  without it (theta_m0 = 0) the gear would start at -0 N m
+Gen3_J2_act: 8 robotics block(s) set to 'Code generation'
+Commented out the unused IK chain: Constant, Constant1, Coordinate Transformation Conversion, Delay, Inverse Kinematics
+Saved D:\Capstone_design\work\stage3_repro_1208\stage3_robot\Gen3_J2_act.slx (Jr = 0.249 kg m^2 in the CTC, ode23t, MaxStep 1e-3)
+===== build OK 22.6 s
+ideal: reused D:\Capstone_design\work\stage3_repro_1208\stage3_robot\results\p2p_ctc_off_out.mat
+[1/2] act_jr (ctc_Jr(2) = 0.249, tau0(2) = 0.000 N m) ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1       2.4242e-05       8.8385e-06        0.00030722         0.00030722               0.02259             0.016458         0.009237                 0       
+      2       2.4844e-05       1.2198e-05        0.00010746            0.50001                36.766                11.28           7.1861           0.12817       
+      3       2.4078e-05       8.6832e-06        0.00010556         0.00010556             0.0077616              0.22969          0.14641                 0       
+      4        5.974e-05       2.8724e-05         0.0002506            0.50004                36.768              0.14326         0.080482                 0       
+      5       4.7044e-05       1.7104e-05        0.00020784         0.00020784              0.015283           0.00027303       0.00015357                 0       
+      6       4.6762e-05       2.2159e-05        0.00019161         0.00019161              0.014089             0.018494         0.010357                 0       
+      7       7.1748e-07       3.3779e-07        2.7641e-06         2.7641e-06            0.00020324           0.00035167       0.00019789                 0       
+
+[act_jr] Joint 2: max error 0.0248 mrad, peak speed 0.500 rad/s (37% of limit), peak torque 11.28 N m
+done (114 s)
+[2/2] act_nojr (ctc_Jr(2) = 0.000, tau0(2) = 0.000 N m) ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1          0.01302        0.0044088          0.036179           0.036179               2.6602              0.016493        0.0091738                 0       
+      2        0.0056277        0.0026857          0.013271            0.50839               37.382                11.299           7.1908           0.13557       
+      3        0.0061231        0.0020119          0.031465           0.031465               2.3136                0.2293          0.14597                 0       
+      4         0.013239        0.0061999          0.031003            0.52017               38.248               0.10963         0.064573                 0       
+      5          0.01396        0.0052619          0.026404           0.026404               1.9415            0.00019725       0.00011718                 0       
+      6         0.010177        0.0047051          0.023709           0.023709               1.7433              0.020467         0.011233                 0       
+      7       0.00032434       0.00010659        0.00083416         0.00083416             0.061335            0.00038948       0.00021463                 0       
+
+[act_nojr] Joint 2: max error 5.63 mrad, peak speed 0.508 rad/s (37% of limit), peak torque 11.30 N m
+done (13 s)
+        Case        ctc_Jr2_kgm2    MaxErr_j2_mrad    MaxErr_j4_mrad    MaxErr_all_mrad    DevFromIdeal_j2_mrad    DevFromIdeal_all_mrad    PeakTauJ2_Nm    MaxCmdMinusApplied_j2_Nm    StartMismatch_Nm    PeakIqCmd_A    PeakV_V    PeakMotorSpeed_rpm    PeakGearDeflection_mrad    Runtime_s
+    ____________    ____________    ______________    ______________    _______________    ____________________    _____________________    ____________    ________________________    ________________    ___________    _______    __________________    _______________________    _________
+
+    {'ideal'   }           0           0.021691          0.021725          0.021725                    0                        0              11.281                     0                       NaN            NaN          NaN              NaN                      NaN                NaN  
+    {'act_jr'  }       0.249           0.024844           0.05974           0.05974              0.04365                 0.076535               11.28               0.12817                4.2955e-06         2.6082       1.5188           476.94                  0.80571             113.87  
+    {'act_nojr'}           0             5.6277            13.239             13.96               5.6341                    13.96              11.299               0.13557                4.0579e-06         2.6132       1.5348           484.94                  0.80705             12.846  
+
+[check] act_jr, first 2 s, MaxStep 2e-4 RelTol 1e-5 ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1       2.4244e-05       1.4509e-05         0.0003076          0.0003076              0.022618             0.016458        0.0099193                 0       
+      2       2.4854e-05       1.3403e-05        0.00010754            0.49999                36.764                6.022           2.1852           0.12707       
+      3       2.4074e-05       1.2388e-05        0.00010569         0.00010569             0.0077714              0.12263         0.045087                 0       
+      4       5.9751e-05       3.2006e-05        0.00025086            0.49999                36.764              0.14326         0.086352                 0       
+      5       4.7043e-05       2.6153e-05         0.0002081          0.0002081              0.015302           0.00027303       0.00016453                 0       
+      6       4.6763e-05       2.4908e-05        0.00019185         0.00019185              0.014106             0.018486         0.011149                 0       
+      7       7.1754e-07       3.7047e-07        2.7676e-06         2.7676e-06             0.0002035           0.00035151       0.00021176                 0       
+
+[act_jr_fine] Joint 2: max error 0.0249 mrad, peak speed 0.500 rad/s (37% of limit), peak torque 6.02 N m
+done (10 s)
+    Window_s    MaxStep_used    DiffQ2_mrad    DiffQall_mrad    DiffTauJ_Nm     DiffIq_A 
+    ________    ____________    ___________    _____________    ___________    __________
+
+       2           "1e-3"       5.2745e-05      5.2746e-05      0.00013546     4.3301e-06
+
+Step size OK: q changes by 5.3e-05 mrad with a 5x smaller step (< 0.01 mrad).
+PASS: actuator starts aligned, stays inside current, voltage and gear limits.
+===== run OK 139.5 s

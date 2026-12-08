@@ -1,0 +1,80 @@
+26.2.0.3433840 (R2026b) Update 1
+Saved D:\Capstone_design\work\stage3_repro_1208\stage3_robot\p2p_input.mat  (t_end = 8.50 s)
+ joint |  q0 [rad] | delta [rad] | peak speed [rad/s] | % of limit | peak acc [rad/s^2]
+   1   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   2   |    0.0000 |      0.8000 |             0.5000 |      36.8 |     0.5132
+   3   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   4   |    0.0000 |     -0.8000 |             0.5000 |      36.8 |     0.5132
+   5   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   6   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   7   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+[경고: Variables specified on the SimulationInput object with global scope will not be resolved by 'existsInGlobalScope'.] 
+[> existsInGlobalScope
+robotics.slcore.internal.util.existsInGlobalScope (25번 라인)에서
+robotics.slmanip.internal.block.RBTAlgorithmBlockMasks.createIKInfoBusIfNeeded (903번 라인)에서
+robotics.slmanip.internal.block.RBTAlgorithmBlockMasks.createIKInfoBus (260번 라인)에서
+Simulink.Simulation.internal.DesktopSimHelper에서
+Simulink.Simulation.internal.DesktopSimHelper.sim에서
+Simulink/SimulationInput/sim에서
+run_p2p_ideal (42번 라인)에서
+run_repro_p2p (4번 라인)에서] 
+    Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1        0.0019539       0.00074183         0.0052413          0.0052413              0.38539              0.016631        0.0093385              0          
+      2        0.0070537        0.0049044         0.0056784             0.5052               37.147                11.316           7.2127              0          
+      3        0.0023999       0.00075473         0.0071024          0.0071024              0.52224               0.23201          0.14799              0          
+      4         0.015981         0.011163          0.015236            0.51349               37.756               0.16304         0.076218              0          
+      5        0.0010581       0.00038792         0.0031774          0.0031774              0.23363             0.0003109       0.00014096              0          
+      6         0.020843         0.012377          0.027352           0.027352               2.0112              0.024819         0.014968              0          
+      7        0.0073434        0.0042947          0.013826           0.013826               1.0166            0.00047428       0.00028518              0          
+
+[ideal] Joint 2: max error 7.05 mrad, peak speed 0.505 rad/s (37% of limit), peak torque 11.32 N m
+                      M22_min: 1.1577
+                      M22_max: 1.3206
+               M22_change_pct: 12.9766
+                   M24_absmax: 0.4688
+             M24_over_M22_pct: 35.4983
+                   M23_absmax: 0.0206
+                 Jr_reflected: 0.2490
+       M22_plus_Jr_change_pct: 10.8291
+    Jr_share_of_total_pct_min: 15.8636
+
+M22 changes 13% over the motion; with the reflected rotor inertia (0.249 kg m^2) the motor sees a 11% change.
+===== [p2p] OK 45.0 s =====
+robotToTest.Gravity = [0 0 -9.81]   (plant MechanismConfiguration: [0 0 -9.81])
+
+body                     robot [kg]   plant [kg]
+Shoulder_Link                2.0090       2.0090
+HalfArm1_Link                1.1060       1.1060
+HalfArm2_Link                1.1060       1.1060
+ForeArm_Link                 0.8950       0.8950
+Wrist1_Link                  0.6540       0.6540
+Wrist2_Link                  0.6540       0.6540
+Bracelet_Link                0.3141       0.3141
+EndEffector_Link             0.0000       0.0000
+ball                              -       0.1000
+TOTAL                        6.7381       6.7381   (links matched by name)
+
+CTC Kp gain: 100
+== tilted hold 3.6-4.4 s  (max |qd| = 0.012 rad/s)
+ joint | tau_applied | g_model | delta=tau-g | M*Kp*e | ball gravity | delta-ball
+   1   |     -0.0001 | -0.0001 |    -0.0000 | 0.0000 |      -0.0000 |    -0.0000
+   2   |    -11.0763 | -10.7803 |    -0.2959 | -0.2975 |      -0.2966 |     0.0006
+   3   |      0.2282 |  0.2189 |     0.0093 | 0.0094 |       0.0093 |    -0.0000
+   4   |      0.0412 |  0.0393 |     0.0019 | 0.0010 |       0.0015 |     0.0003
+   5   |      0.0001 |  0.0001 |    -0.0000 | -0.0000 |      -0.0000 |    -0.0000
+   6   |     -0.0045 | -0.0037 |    -0.0008 | -0.0012 |      -0.0009 |     0.0001
+   7   |     -0.0001 | -0.0001 |    -0.0000 | 0.0000 |       0.0000 |    -0.0000
+== upright hold 0.1-0.4 s  (max |qd| = 3.3e-17 rad/s)
+ joint | tau_applied | g_model | delta=tau-g | M*Kp*e | ball gravity | delta-ball
+   1   |      0.0000 |  0.0000 |    -0.0000 | -0.0000 |       0.0000 |    -0.0000
+   2   |      0.0002 |  0.0002 |    -0.0000 | 0.0000 |      -0.0000 |    -0.0000
+   3   |     -0.0000 | -0.0000 |     0.0000 | -0.0000 |      -0.0000 |     0.0000
+   4   |      0.0002 |  0.0002 |    -0.0000 | -0.0000 |      -0.0000 |    -0.0000
+   5   |      0.0000 |  0.0000 |    -0.0000 | -0.0000 |       0.0000 |    -0.0000
+   6   |      0.0001 |  0.0001 |    -0.0000 | -0.0000 |      -0.0000 |    -0.0000
+   7   |      0.0000 |  0.0000 |    -0.0000 | -0.0000 |       0.0000 |    -0.0000
+
+CONFIRMED: the missing gravity is the 0.1 kg ball. Joint 2: mismatch -0.2959 N m, ball -0.2966 N m, residual 0.0006 N m.
+===== [gravity] OK 1.1 s =====

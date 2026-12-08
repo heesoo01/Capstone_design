@@ -1,0 +1,186 @@
+26.2.0.3433840 (R2026b) Update 1
+
+===== [slot] start 08-Dec-2026 11:57:25 =====
+Source model: D:\Capstone_design\work\stage3_repro_1208\stage3_robot\..\models\original\Gen3_throw_baseline.slx
+Saved D:\Capstone_design\work\stage3_repro_1208\stage3_robot\Gen3_J2_slot.slx (joint-2 slot, ideal pass-through)
+===== [slot] OK 6.8 s =====
+
+===== [slot_t] start 08-Dec-2026 11:57:32 =====
+[경고: Variables specified on the SimulationInput object with global scope will not be resolved by 'existsInGlobalScope'.] 
+[> existsInGlobalScope
+robotics.slcore.internal.util.existsInGlobalScope (25번 라인)에서
+robotics.slmanip.internal.block.RBTAlgorithmBlockMasks.createIKInfoBusIfNeeded (903번 라인)에서
+robotics.slmanip.internal.block.RBTAlgorithmBlockMasks.createIKInfoBus (260번 라인)에서
+Simulink.Simulation.internal.DesktopSimHelper에서
+Simulink.Simulation.internal.DesktopSimHelper.sim에서
+Simulink/SimulationInput/sim에서
+test_stage3_slot (28번 라인)에서
+run_repro_1to4>@()test_stage3_slot('baseline_input_decel.mat') (6번 라인)에서
+run_repro_1to4 (16번 라인)에서] 
+[경고: Multibody Explorer requires Java to be enabled. Please make sure MATLAB is running with Java enabled and with a valid display. It is not possible to see Simscape Multibody
+visualization using Mechanics Explorer when running MATLAB with the -nojvm or -nodisplay option. Please turn off visualization in the Simscape Multibody: Explorer configuration
+pane of the model 'Gen3_throw_baseline' to silence this warning.] 
+[> Simulink.Simulation.internal.DesktopSimHelper
+Simulink.Simulation.internal.DesktopSimHelper.sim에서
+Simulink/SimulationInput/sim에서
+test_stage3_slot (28번 라인)에서
+run_repro_1to4>@()test_stage3_slot('baseline_input_decel.mat') (6번 라인)에서
+run_repro_1to4 (16번 라인)에서] 
+[경고: Multibody Explorer requires Java to be enabled. Please make sure MATLAB is running with Java enabled and with a valid display. It is not possible to see
+Simscape Multibody visualization using Mechanics Explorer when running MATLAB with the -nojvm or -nodisplay option. Please turn off visualization in the
+Simscape Multibody: Explorer configuration pane of the model 'Gen3_J2_slot' to silence this warning.] 
+[> Simulink.Simulation.internal.DesktopSimHelper
+Simulink.Simulation.internal.DesktopSimHelper.sim에서
+Simulink/SimulationInput/sim에서
+test_stage3_slot (28번 라인)에서
+run_repro_1to4>@()test_stage3_slot('baseline_input_decel.mat') (6번 라인)에서
+run_repro_1to4 (16번 라인)에서] 
+           same_time_grid: 1
+            q_maxdiff_rad: 0
+         qd_maxdiff_rad_s: 0
+       tau_cmd_maxdiff_Nm: 0
+    tau_applied_vs_cmd_Nm: 0
+         j2_q_maxdiff_rad: 0
+
+PASS: actuator slot is transparent (all differences < 1e-09).
+===== [slot_t] OK 40.7 s =====
+
+===== [p2p] start 08-Dec-2026 11:58:12 =====
+===== [p2p] FAILED 0.0 s: "traj"을(를) 정적 작업 공간에 추가하려고 했습니다.
+
+오류 발생: run_stage3_p2p (5번 라인)
+traj = make_p2p_trajectory();
+^^^^
+오류 발생: run_repro_1to4>@()run_stage3_p2p() (7번 라인)
+         'p2p',     @() run_stage3_p2p();
+                        ^^^^^^^^^^^^^^^^
+오류 발생: run_repro_1to4 (16번 라인)
+        steps{k,2}();
+        ^^^^^^^^^^^^ =====
+
+===== [gravity] start 08-Dec-2026 11:58:12 =====
+===== [gravity] FAILED 0.1 s: 다음 사용 중 오류가 발생함: load
+파일 또는 디렉터리 "D:\Capstone_design\work\stage3_repro_1208\stage3_robot\results\p2p_ideal_out.mat"을(를) 찾을 수 없습니다.
+
+오류 발생: diagnose_gravity_mismatch (18번 라인)
+L = load(outMat);
+    ^^^^^^^^^^^^
+오류 발생: run_repro_1to4>@()diagnose_gravity_mismatch() (8번 라인)
+         'gravity', @() diagnose_gravity_mismatch();
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+오류 발생: run_repro_1to4 (16번 라인)
+        steps{k,2}();
+        ^^^^^^^^^^^^ =====
+
+===== [payload] start 08-Dec-2026 11:58:12 =====
+Saved D:\Capstone_design\work\stage3_repro_1208\stage3_robot\Gen3_J2_payload.slx (CTC payload 0.1 kg until t_release_plan)
+===== [payload] OK 1.7 s =====
+
+===== [payl_t] start 08-Dec-2026 11:58:14 =====
+p2p_input.mat not found -> make_p2p_trajectory (default slow motion)
+Saved D:\Capstone_design\work\stage3_repro_1208\stage3_robot\p2p_input.mat  (t_end = 8.50 s)
+ joint |  q0 [rad] | delta [rad] | peak speed [rad/s] | % of limit | peak acc [rad/s^2]
+   1   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   2   |    0.0000 |      0.8000 |             0.5000 |      36.8 |     0.5132
+   3   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   4   |    0.0000 |     -0.8000 |             0.5000 |      36.8 |     0.5132
+   5   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   6   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+   7   |    0.0000 |      0.0000 |             0.0000 |       0.0 |     0.0000
+[1/5] slow motion, ideal (no payload) ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1        0.0019539       0.00074183         0.0052413          0.0052413              0.38539              0.016631        0.0093385              0          
+      2        0.0070537        0.0049044         0.0056784             0.5052               37.147                11.316           7.2127              0          
+      3        0.0023999       0.00075473         0.0071024          0.0071024              0.52224               0.23201          0.14799              0          
+      4         0.015981         0.011163          0.015236            0.51349               37.756               0.16304         0.076218              0          
+      5        0.0010581       0.00038792         0.0031774          0.0031774              0.23363             0.0003109       0.00014096              0          
+      6         0.020843         0.012377          0.027352           0.027352               2.0112              0.024819         0.014968              0          
+      7        0.0073434        0.0042947          0.013826           0.013826               1.0166            0.00047428       0.00028518              0          
+
+[ideal] Joint 2: max error 7.05 mrad, peak speed 0.505 rad/s (37% of limit), peak torque 11.32 N m
+[1/5] done (26 s)
+[2/5] slow motion, payload 0.1 kg ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1       5.5449e-09       1.5268e-09        3.1155e-08         3.1155e-08            2.2908e-06              0.01649        0.0092369              0          
+      2       2.1691e-05         5.39e-06        0.00027221            0.50024                36.783               11.281           7.1862              0          
+      3        1.353e-09       3.6127e-10        8.7803e-09         8.7803e-09            6.4561e-07              0.22969          0.14641              0          
+      4       2.1725e-05       5.3874e-06         0.0002719            0.50024                36.783              0.14348         0.080495              0          
+      5       1.4043e-09       3.9211e-10          8.92e-09           8.92e-09            6.5588e-07           0.00027343        0.0001536              0          
+      6       2.7071e-08       7.7474e-09        1.7347e-07         1.7347e-07            1.2755e-05             0.018524         0.010357              0          
+      7       1.5093e-09       4.2104e-10        9.5404e-09         9.5404e-09             7.015e-07           0.00035224       0.00019788              0          
+
+[payload] Joint 2: max error 0.0217 mrad, peak speed 0.500 rad/s (37% of limit), peak torque 11.28 N m
+[2/5] done (25 s)
+[3/5] slow motion, payload set 0.12 kg ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1       0.00037937       0.00014728         0.0010268          0.0010268             0.075502              0.016437        0.0092181              0          
+      2        0.0013687       0.00094955         0.0010864            0.49943               36.723                11.273           7.1809              0          
+      3       0.00045959       0.00014359         0.0014294          0.0014294              0.10511               0.22929          0.14613              0          
+      4        0.0029445        0.0020805         0.0026949            0.49898                36.69                0.1422         0.082786              0          
+      5        0.0002229       9.4555e-05        0.00073614         0.00073614             0.054128            0.00027198       0.00015977              0          
+      6        0.0027096        0.0016856         0.0032588          0.0032588              0.23962              0.018066        0.0099373              0          
+      7       0.00059119        0.0003349         0.0014266          0.0014266               0.1049            0.00034377       0.00018995              0          
+
+[payload_0p12] Joint 2: max error 1.37 mrad, peak speed 0.499 rad/s (37% of limit), peak torque 11.27 N m
+[3/5] done (47 s)
+[4/5] throw, Gen3_J2_slot ... done (3 s)
+[5/5] throw, Gen3_J2_payload ... done (6 s)
+     Motion             Case            J2_maxErr_mrad    J4_maxErr_mrad    J6_maxErr_mrad    AllJoints_maxErr_mrad    J2_holdOrPostErr_mrad    J4_holdOrPostErr_mrad    PayloadOff_at_s    t_release_s
+    _________    ___________________    ______________    ______________    ______________    _____________________    _____________________    _____________________    _______________    ___________
+
+    {'p2p'  }    {'ideal'          }         7.0537            15.981             20.843              20.843                    -6.988                   14.949                NaN              NaN    
+    {'p2p'  }    {'payload'        }       0.021691          0.021725         2.7071e-05            0.021725                -0.0051685                0.0051606                NaN              NaN    
+    {'p2p'  }    {'payload_0p12'   }         1.3687            2.9445             2.7096              2.9445                    1.3565                  -2.8141                NaN              NaN    
+    {'throw'}    {'Gen3_J2_slot'   }         10.954            23.194             159.89              159.89                   0.33929                 0.046799                NaN              2.1    
+    {'throw'}    {'Gen3_J2_payload'}       0.017851          0.023121           0.026266            0.026266                 0.0096191                 0.011445                2.1              2.1    
+
+PASS: payload-aware CTC removes the hold error (max 0.0217 mrad on all joints).
+===== [payl_t] OK 108.7 s =====
+
+===== [ctc] start 08-Dec-2026 12:00:17 =====
+Saved D:\Capstone_design\work\stage3_repro_1208\stage3_robot\Gen3_J2_ctc.slx (ctc_Jr = 0, option off)
+===== [ctc] OK 1.3 s =====
+
+===== [ctc_t] start 08-Dec-2026 12:00:18 =====
+[1/2] slow motion, ctc_Jr off ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1       5.5449e-09       1.5268e-09        3.1155e-08         3.1155e-08            2.2908e-06              0.01649        0.0092369              0          
+      2       2.1691e-05         5.39e-06        0.00027221            0.50024                36.783               11.281           7.1862              0          
+      3        1.353e-09       3.6127e-10        8.7803e-09         8.7803e-09            6.4561e-07              0.22969          0.14641              0          
+      4       2.1725e-05       5.3874e-06         0.0002719            0.50024                36.783              0.14348         0.080495              0          
+      5       1.4043e-09       3.9211e-10          8.92e-09           8.92e-09            6.5588e-07           0.00027343        0.0001536              0          
+      6       2.7071e-08       7.7474e-09        1.7347e-07         1.7347e-07            1.2755e-05             0.018524         0.010357              0          
+      7       1.5093e-09       4.2104e-10        9.5404e-09         9.5404e-09             7.015e-07           0.00035224       0.00019788              0          
+
+[ctc_off] Joint 2: max error 0.0217 mrad, peak speed 0.500 rad/s (37% of limit), peak torque 11.28 N m
+[1/2] done (25 s)
+[2/2] slow motion, ctc_Jr(2) = 0.249 ...     Joint    MaxPosErr_rad    RmsPosErr_rad    MaxVelErr_rad_s    PeakSpeed_rad_s    PeakSpeed_pct_of_1p36    PeakTorque_Nm    RmsTorque_Nm    Cmd_minus_Applied_Nm
+    _____    _____________    _____________    _______________    _______________    _____________________    _____________    ____________    ____________________
+
+      1        0.0055083        0.0019766          0.016195           0.016195               1.1908              0.016713        0.0092689              0          
+      2        0.0025346        0.0013352         0.0061694            0.49665               36.518                11.276           7.1832              0          
+      3        0.0025138        0.0008504          0.011131           0.011131              0.81848               0.23065           0.1467              0          
+      4        0.0059615        0.0030554          0.014412            0.49243               36.208               0.16084         0.089047              0          
+      5        0.0062481        0.0024121          0.012928           0.012928              0.95061            0.00031354       0.00017323              0          
+      6        0.0045835        0.0023096          0.011034           0.011034              0.81133              0.017623        0.0099094              0          
+      7       7.1676e-05       3.0212e-05        0.00015466         0.00015466             0.011372              0.000335       0.00018932              0          
+
+[ctc_jr_on] Joint 2: max error 2.53 mrad, peak speed 0.497 rad/s (37% of limit), peak torque 11.28 N m
+[2/2] done (58 s)
+     off_vs_payload_q_maxdiff_rad: 0
+    off_vs_payload_tau_maxdiff_Nm: 0
+           rebuild_off_maxdiff_Nm: 0.0047
+            rebuild_on_maxdiff_Nm: 0.0016
+                          Jr_kgm2: 0.2490
+              Jr_times_a2_peak_Nm: 0.0787
+        tau2_on_minus_off_peak_Nm: 0.0236
+                on_maxErr_j2_mrad: 2.5346
+                on_maxErr_j4_mrad: 5.9615
+               on_maxErr_all_mrad: 6.2481
+
+PASS: CTC = (M + diag(ctc_Jr))*a + C*qd + g; option off is identical to Gen3_J2_payload.
+===== [ctc_t] OK 86.1 s =====

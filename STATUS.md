@@ -16,6 +16,11 @@ Claude Code와 채팅이 같이 쓰는 진행 상황 파일이다. 맨 위가 �
 
 ## 작업 로그
 
+### 2026-12-08 [Code] stage3 재현 1–4단계
+- main `2972ca9`를 `work/stage3_repro_1208/`에 풀어 실행(팀 코드 수정 없음). 슬롯·공 반영·회전자 관성 시험 모두 PASS, 커밋값과 완전히 같음.
+- 이상 토크 느린 동작(11-20 커밋 결과)만 4–5번째 자리에서 다름(최대 0.17 %). 11-21에 로그 방식이 1 ms 강제 → Refine 10으로 바뀐 뒤라서로 봄(옛 설정 재실행은 안 함). README 자릿수로는 같음.
+- 5단계(액추에이터 꽂기): 희수가 MinGW-w64 애드온 설치(14.2.0) 후 실행, PASS, 실행 시간 열 빼고 커밋값과 완전히 같음(빌드 23 s + 실행 140 s). → **stage3 재현 끝.** 기록 `work/stage3_repro_1208/repro_log.md`. 다음: stage3 리뷰.
+
 ### 2026-12-08 [Code] stage2 팀 저장소 PR #8
 - 팀 저장소 branch `heesoo/stage2-eval`(PR #7 branch 위에 쌓음) → PR #8 https://github.com/RAMS-Capstone/SME_Capstone/pull/8 (base `heesoo/stage1-review`). #7 병합 뒤 base를 main으로 바꿔야 함. 병합은 민혁.
 - 내용: `stage2_actuator/eval_stage2.m`(work 스크립트를 팀 폴더 경로로 옮김), `results/stage2_eval_damping/throw.csv/.png`, README "재현과 평가" 절. 팀 폴더에서 build→eval 다시 실행, work 결과와 차이 0(실행 시간 열 제외). 출력 `work/stage2_eval_1208/team_run_stdout.txt`.
